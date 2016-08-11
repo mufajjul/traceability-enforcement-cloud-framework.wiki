@@ -1,5 +1,5 @@
 -------------------------------------------------------------------
-#Welcome to the Traceability Enforcement Cloud Framework wiki page!
+#Welcome to the Traceability Enforcement Cloud Framework Wiki Page!
 -------------------------------------------------------------------
 
 Traceability Enforcement Cloud Framework (TECF) is designed to support cloud applications or services with provenance capabilities, such as modelling, capturing, encoding and sotrage of provenance data. The framework provides two stacks (server side and Client side) to facilitate ease of provenance integration with services via APIs. It hides all the underlying complex mechanisms of modelling and ecoding & storage of provenance data.  On top of that, it provides facilities for enabling provenance-based access control, based on the novel cProvl policy language. 
